@@ -605,7 +605,7 @@
 - [Annual Security Reports](https://github.com/jacobdjwilson/awesome-annual-security-reports#readme) - Exploring cybersecurity trends, insights, and challenges.
 - [CI/CD Attacks](https://github.com/TupleType/awesome-cicd-attacks#readme) - Offensive research of systems and processes related to developing and deploying code.
 - [OpenID Connect](https://github.com/cerberauth/awesome-openid-connect#readme) - Identity standard and authentication protocol built on OAuth 2.0 for user identity assertion.
-- [Cybersecurity Datasets](https://github.com/jordanricky1604-ship-it/awesome-cybersecurity-datasets#readme) - Empirical network captures, malware corpora, telemetry logs, and benchmarks for threat research.
+- [Cybersecurity Datasets](https://github.com/jordanricky1604-ship-it/awesome-cybersecurity-datasets#readme) - Evaluating threat detection, intrusion analysis, and security defenses using empirical network, host, malware, and vulnerability data.
 
 ## Content Management Systems
 
